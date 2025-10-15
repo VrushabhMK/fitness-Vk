@@ -1,0 +1,5 @@
+{
+  "name": "AI Fitness Coach",
+  "description": "Generate a unique Workout of the Day (WOD) tailored to specific muscle groups using the power of AI. Get inspired and achieve your fitness goals with personalized exercise plans.",
+  "requestFramePermissions": []
+}
